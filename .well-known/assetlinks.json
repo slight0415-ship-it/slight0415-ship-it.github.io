@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.decibel53.app",
+        "sha256_cert_fingerprints": ["0B:F5:47:81:F5:B0:BD:D6:A8:44:CD:54:5D:29:D0:7D:2E:E7:F7:F2:95:D0:86:7C:A1:21:F6:7F:2B:C8:C0:07"]
+      }
+    }]
