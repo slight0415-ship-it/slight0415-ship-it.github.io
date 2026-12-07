@@ -2,7 +2,7 @@
       "relation": ["delegate_permission/common.handle_all_urls"],
       "target": {
         "namespace": "android_app",
-        "package_name": "com.decibel53.app",
-        "sha256_cert_fingerprints": ["0B:F5:47:81:F5:B0:BD:D6:A8:44:CD:54:5D:29:D0:7D:2E:E7:F7:F2:95:D0:86:7C:A1:21:F6:7F:2B:C8:C0:07"]
+        "package_name": "com.eduara.db53",
+        "sha256_cert_fingerprints": ["E6:B8:C7:C4:79:DD:04:75:6B:99:40:25:81:EA:A2:2D:E9:3D:B8:CE:42:C3:7B:F1:6A:4F:25:A3:71:AC:6E:81"]
       }
     }]
