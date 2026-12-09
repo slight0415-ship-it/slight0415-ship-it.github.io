@@ -2,7 +2,7 @@
       "relation": ["delegate_permission/common.handle_all_urls"],
       "target": {
         "namespace": "android_app",
-        "package_name": "com.eduara.db53",
-        "sha256_cert_fingerprints": ["E6:B8:C7:C4:79:DD:04:75:6B:99:40:25:81:EA:A2:2D:E9:3D:B8:CE:42:C3:7B:F1:6A:4F:25:A3:71:AC:6E:81"]
+        "package_name": "io.github.slight0415_ship_it.twa",
+        "sha256_cert_fingerprints": ["D8:20:3C:C5:61:3F:AF:5F:D7:0E:70:37:DA:54:58:06:0B:98:21:0D:47:3B:D8:8B:9A:C1:82:3D:BD:7B:B6:F2"]
       }
     }]
