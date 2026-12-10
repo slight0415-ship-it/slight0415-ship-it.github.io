@@ -7,8 +7,8 @@
       "namespace": "android_app",
       "package_name": "io.github.slight0415_ship_it.twa",
       "sha256_cert_fingerprints": [
-        "기존에_들어있던_업로드_키_SHA256",
-        "1D:FC:93:86:A5:67:83:1F:B3:5B:6F:1D:0A:9E:8E:03:EC:D6:A5:8E:26:3E:3B:AE:9B:1D:07:86:77:3D:AB:E8"
+        "1D:FC:93:86:A5:67:83:1F:B3:5B:6F:1D:0A:9E:8E:03:EC:D6:A5:8E:26:3E:3B:AE:9B:1D:07:86:77:3D:AB:E8",
+        "4D:6E:CA:C6:A7:B3:5C:9B:63:A8:13:1A:3D:CD:DA:55:8E:38:90:A0:0B:3F:E0:D7:7F:05:0C:EF:49:43:4C:33"
       ]
     }
   }
